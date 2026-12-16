@@ -57,7 +57,7 @@
     "@types/geojson": "^7946.0.16",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.2.1",
-    "cssnano": "^7.1.0",
+    "cssnano": "^10.1.1",
     "jest": "^30.0.5",
     "jest-environment-jsdom": "^30.0.5",
     "jest-fetch-mock": "^3.0.3",
